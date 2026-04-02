@@ -1,7 +1,9 @@
-package cn.iocoder.boot.springsecurity.system.service;
+package cn.iocoder.boot.springsecurity.system.api;
 
+import cn.hutool.core.bean.BeanUtil;
 import cn.iocoder.boot.springsecurity.system.DTO.OAuth2AccessTokenCheckRespDTO;
-import cn.iocoder.boot.springsecurity.system.OAuth2TokenCommonApi;
+import cn.iocoder.boot.springsecurity.system.dal.DO.OAuth2AccessTokenDO;
+import cn.iocoder.boot.springsecurity.system.service.OAuth2TokenService;
 import jakarta.annotation.Resource;
 import org.springframework.stereotype.Service;
 
@@ -15,6 +17,7 @@ public class OAuth2TokenApiImpl implements OAuth2TokenCommonApi {
     private OAuth2TokenService oauth2TokenService;
     @Override
     public OAuth2AccessTokenCheckRespDTO checkAccessToken(String accessToken) {
-
+        OAuth2AccessTokenDO accessTokenDO = oauth2TokenService.checkAccessToken(accessToken);
+        return BeanUtil.toBean(accessTokenDO, OAuth2AccessTokenCheckRespDTO.class);
     }
 }

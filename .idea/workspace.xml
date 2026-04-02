@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f1125e37-34a0-4faf-8f36-6d76c2d6667a" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/lombok.config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/Object/BeanUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/ErrorCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/ServiceException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/enums/GlobalErrorCodeConstants.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/enums/ServiceErrorCodeRange.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/util/ServiceExceptionUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/uitl/DataUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/mybatis/Mapper/BaseMapperX.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/BaseDO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/OAuth2RefreshTokenDO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/mysql/OAuth2AccessTokenMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/mysql/OAuth2RefreshTokenMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/redis/OAuth2AccessTokenRedisDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/uitl/json/JsonUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityAutoConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityAutoConfiguration.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/WebProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/WebProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/control/AdminController.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/control/AdminController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/ArrayValuable.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/ArrayValuable.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/UserTypeEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/UserTypeEnum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/LoginUser.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/LoginUser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/context/TransmittableThreadLocalSecurityContextHolderStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/context/TransmittableThreadLocalSecurityContextHolderStrategy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/filter/TokenAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/filter/TokenAuthenticationFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AccessDeniedHandlerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AccessDeniedHandlerImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AuthenticationEntryPointImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AuthenticationEntryPointImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/SecurityUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/SecurityUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/WebFrameworkUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/WebFrameworkUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/DTO/OAuth2AccessTokenCheckRespDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/DTO/OAuth2AccessTokenCheckRespDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenApiImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenApiImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenCommonApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenCommonApi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/OAuth2AccessTokenDO.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/OAuth2AccessTokenDO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenService.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenServiceImpl.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin Class" />
+        <option value="Enum" />
+        <option value="spring-beans.schema" />
+        <option value="Interface" />
+        <option value="Exception" />
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ElenaMira&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ElenaMira/springbootLab.git&quot;,
+    &quot;accountId&quot;: &quot;7aac0b6d-f1a9-4eae-833e-d0884e5af211&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$USER_HOME$/.jdks/ms-17.0.16/lib/src.zip!/java.base/java/lang/String.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/cn/hutool/hutool-core/5.8.38/hutool-core-5.8.38-sources.jar!/cn/hutool/core/date/DateUtil.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/com/baomidou/mybatis-plus-core/3.5.15/mybatis-plus-core-3.5.15.jar!/com/baomidou/mybatisplus/core/conditions/query/LambdaQueryWrapper.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/com/baomidou/mybatis-plus-core/3.5.15/mybatis-plus-core-3.5.15.jar!/com/baomidou/mybatisplus/core/mapper/BaseMapper.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30-sources.jar!/lombok/Data.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/data/spring-data-redis/3.5.10/spring-data-redis-3.5.10.jar!/org/springframework/data/redis/core/ValueOperations.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/security/spring-security-core/6.5.9/spring-security-core-6.5.9.jar!/org/springframework/security/core/AuthenticationException.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/security/spring-security-core/6.5.9/spring-security-core-6.5.9.jar!/org/springframework/security/core/context/SecurityContextHolderStrategy.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/security/spring-security-core/6.5.9/spring-security-core-6.5.9.jar!/org/springframework/security/core/context/SecurityContextImpl.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/security/spring-security-web/6.5.9/spring-security-web-6.5.9.jar!/org/springframework/security/web/AuthenticationEntryPoint.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/security/spring-security-web/6.5.9/spring-security-web-6.5.9.jar!/org/springframework/security/web/access/ExceptionTranslationFilter.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://F:/software/apache-maven-3.9.10-bin/apache-maven-3.9.10/repository/org/springframework/spring-core/6.2.17/spring-core-6.2.17.jar!/org/springframework/util/Assert.class" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="userSettingsFile" value="F:\software\apache-maven-3.9.10-bin\apache-maven-3.9.10\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="21" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3BevT8KyQmrJgofNlXSLEcW9jHp" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.SpringSecurityApplication.executor": "Debug",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "问题",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.33103448",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Spring Boot.SpringSecurityApplication">
+    <configuration name="SpringBootLabApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="springBootLab" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.iocoder.boot.springbootlab.SpringBootLabApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringBootLabApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="springBootLab" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.iocoder.boot.springbootlab.SpringBootLabApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringSecurityApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="spring-security" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.iocoder.boot.springsecurity.SpringSecurityApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.iocoder.boot.springsecurity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringSecurityApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="spring-security" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.iocoder.boot.springsecurity.SpringSecurityApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.iocoder.boot.springsecurity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.SpringSecurityApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\28235\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="f1125e37-34a0-4faf-8f36-6d76c2d6667a" name="更改" comment="" />
+      <created>1774862354814</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774862354814</updated>
+      <workItem from="1774862355711" duration="2754000" />
+      <workItem from="1774865146189" duration="2378000" />
+      <workItem from="1774873317624" duration="14061000" />
+      <workItem from="1775097007971" duration="5912000" />
+      <workItem from="1775113536683" duration="298000" />
+      <workItem from="1775113856858" duration="12139000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

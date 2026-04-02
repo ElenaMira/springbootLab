@@ -1,4 +1,4 @@
-package cn.iocoder.boot.springsecurity.system;
+package cn.iocoder.boot.springsecurity.system.api;
 
 import cn.iocoder.boot.springsecurity.system.DTO.OAuth2AccessTokenCheckRespDTO;
 

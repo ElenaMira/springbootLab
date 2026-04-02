@@ -1,0 +1,6 @@
+spring:
+  data:
+    redis:
+      host: localhost
+      password: zss200417
+      database: 0

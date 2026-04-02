@@ -1,24 +1,25 @@
 package cn.iocoder.boot.springsecurity.core.uitl;
 
 import cn.hutool.core.util.StrUtil;
+import cn.iocoder.boot.springsecurity.core.Enum.UserTypeEnum;
 import cn.iocoder.boot.springsecurity.core.LoginUser;
 import jakarta.annotation.Nullable;
 import jakarta.servlet.http.HttpServletRequest;
-import org.apache.catalina.util.StringUtil;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContext;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.util.StringUtils;
 
-import static cn.iocoder.boot.springsecurity.config.SecurityProperties.AUTHORIZATION_BEARER;
+import static cn.iocoder.boot.springsecurity.core.uitl.WebFrameworkUtils.REQUEST_ATTRIBUTE_LOGIN_USER_TYPE;
 
 /**
  *  Spring Security使用的工具
+ * @author 28235
  */
-public class SercurityUtil {
+public class SecurityUtil {
+    public static final  String AUTHORIZATION_BEARER = "bearer";
     /**
-     *
-     * @return
+     *  获取请求头和请求体的Token
      */
     @Nullable
     public static String obtainToken(HttpServletRequest request,String headerToken,String parameterToken) {
@@ -29,7 +30,9 @@ public class SercurityUtil {
         if (!StringUtils.hasText(token)) {
             return null;
         }
-        int index = token.indexof(AUTHORIZATION_BEARER+" ");
+        int index = token.indexOf(AUTHORIZATION_BEARER+" ");
+        //当index<0时,表明请求头只有token没有标头
+        return index>=0?token.substring(7+index).trim():token;
     }
 
 
