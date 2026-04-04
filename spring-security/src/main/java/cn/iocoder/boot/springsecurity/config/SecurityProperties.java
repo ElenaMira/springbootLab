@@ -20,12 +20,12 @@ public class SecurityProperties {
      *
      */
     @NotEmpty(message = "Token Header不能为空")
-    private String tokenHeader;
+    private String tokenHeader = "zss";
     /**
      * 扫描等需要持久化的通信时,不能自定义Header,此时需要url带参token
      */
     @NotEmpty(message = "Token Parameter不能为空")
-    private String tokenParameter;
+    private String tokenParameter = "token";
     /**
      * mock模式开关,true为开
      */

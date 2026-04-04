@@ -5,10 +5,14 @@ import cn.iocoder.boot.springsecurity.core.Enum.UserTypeEnum;
 import cn.iocoder.boot.springsecurity.core.LoginUser;
 import jakarta.annotation.Nullable;
 import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContext;
 import org.springframework.security.core.context.SecurityContextHolder;
+import org.springframework.security.web.authentication.WebAuthenticationDetailsSource;
 import org.springframework.util.StringUtils;
+
+import java.util.Collections;
 
 import static cn.iocoder.boot.springsecurity.core.uitl.WebFrameworkUtils.REQUEST_ATTRIBUTE_LOGIN_USER_TYPE;
 
@@ -50,8 +54,22 @@ public class SecurityUtil {
         }
         return authentication.getPrincipal() instanceof LoginUser ? (LoginUser)authentication.getPrincipal() : null;
     }
+    public static void setLoginUser(LoginUser loginUser,HttpServletRequest request){
+        Authentication authentication = buildAuthentication(loginUser, request);
+        SecurityContextHolder.getContext().setAuthentication(authentication);
 
+        if(request != null){
 
+        }
+    }
+
+    private static Authentication buildAuthentication(LoginUser loginUser, HttpServletRequest request) {
+        // 创建 UsernamePasswordAuthenticationToken 对象
+        UsernamePasswordAuthenticationToken authenticationToken = new UsernamePasswordAuthenticationToken(
+                loginUser, null, Collections.emptyList());
+        authenticationToken.setDetails(new WebAuthenticationDetailsSource().buildDetails(request));
+        return authenticationToken;
+    }
 
     public static Authentication getAuthentication(){
         SecurityContext context = SecurityContextHolder.getContext();

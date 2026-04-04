@@ -3,10 +3,12 @@ package cn.iocoder.boot.springsecurity.system.DTO;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
+import lombok.Data;
 
 /**
  * @author xiaosheng
  */
+@Data
 public class OAuth2AccessTokenCheckRespDTO {
     /**
      *  用户编号

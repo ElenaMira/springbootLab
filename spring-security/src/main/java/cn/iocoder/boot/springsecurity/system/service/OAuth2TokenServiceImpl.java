@@ -9,6 +9,7 @@ import cn.iocoder.boot.springsecurity.system.dal.mysql.OAuth2AccessTokenMapper;
 import cn.iocoder.boot.springsecurity.system.dal.mysql.OAuth2RefreshTokenMapper;
 import cn.iocoder.boot.springsecurity.system.dal.redis.OAuth2AccessTokenRedisDAO;
 import jakarta.annotation.Resource;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
@@ -17,6 +18,7 @@ import static cn.iocoder.boot.springsecurity.common.exception.util.ServiceExcept
 /**
  * @author xiaosheng
  */
+@Service
 public class OAuth2TokenServiceImpl implements OAuth2TokenService {
     @Resource
     private OAuth2AccessTokenRedisDAO oAuth2AccessTokenRedisDAO;

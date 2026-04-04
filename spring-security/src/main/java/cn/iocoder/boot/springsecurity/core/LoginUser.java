@@ -25,7 +25,7 @@ public class LoginUser {
      * <p>
      * 关联 {@link UserTypeEnum}
      */
-    private String userType;
+    private Integer userType;
 
     /**
      * 额外的用户信息

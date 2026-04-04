@@ -1,11 +1,14 @@
 package cn.iocoder.boot.springsecurity.core.handle;
 
+import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.web.AuthenticationEntryPoint;
 import org.springframework.security.web.access.ExceptionTranslationFilter;
+
+import java.io.IOException;
 
 /**
  * todo:
@@ -19,7 +22,7 @@ import org.springframework.security.web.access.ExceptionTranslationFilter;
 @SuppressWarnings("JavadocReference") // 忽略文档引用报错
 public class AuthenticationEntryPointImpl implements AuthenticationEntryPoint {
     @Override
-    public void commence(HttpServletRequest request, HttpServletResponse response, AuthenticationException e){
+    public void commence(HttpServletRequest request, HttpServletResponse response, AuthenticationException e) throws IOException, ServletException {
         log.debug("[commence][访问 URL({}) 时，没有登录]", request.getRequestURI(), e);
     }
 }

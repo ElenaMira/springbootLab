@@ -5,43 +5,30 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f1125e37-34a0-4faf-8f36-6d76c2d6667a" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/lombok.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/Object/BeanUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/ErrorCode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/ServiceException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/enums/GlobalErrorCodeConstants.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/enums/ServiceErrorCodeRange.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/exception/util/ServiceExceptionUtil.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/uitl/DataUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/mybatis/Mapper/BaseMapperX.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/BaseDO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/OAuth2RefreshTokenDO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/mysql/OAuth2AccessTokenMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/mysql/OAuth2RefreshTokenMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/redis/OAuth2AccessTokenRedisDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/uitl/json/JsonUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-security/src/main/resources/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/common/uitl/collection/CollectionUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/WebSecurityAutoConfigurationAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/infra/framework/monitor/AdminServerConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spring-security/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/SpringSecurityApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/SpringSecurityApplication.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityAutoConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityAutoConfiguration.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/SecurityProperties.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/WebProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/config/WebProperties.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/control/AdminController.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/control/AdminController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/ArrayValuable.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/ArrayValuable.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/UserTypeEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/Enum/UserTypeEnum.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/LoginUser.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/LoginUser.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/context/TransmittableThreadLocalSecurityContextHolderStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/context/TransmittableThreadLocalSecurityContextHolderStrategy.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/filter/TokenAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/filter/TokenAuthenticationFilter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AccessDeniedHandlerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AccessDeniedHandlerImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AuthenticationEntryPointImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/handle/AuthenticationEntryPointImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/SecurityUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/SecurityUtil.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/WebFrameworkUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/core/uitl/WebFrameworkUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/mybatis/Mapper/BaseMapperX.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/mybatis/Mapper/BaseMapperX.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/DTO/OAuth2AccessTokenCheckRespDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/DTO/OAuth2AccessTokenCheckRespDTO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenApiImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenApiImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenCommonApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/api/OAuth2TokenCommonApi.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/OAuth2AccessTokenDO.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/dal/DO/OAuth2AccessTokenDO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenService.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/java/cn/iocoder/boot/springsecurity/system/service/OAuth2TokenServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-security/target/classes/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/spring-security/target/classes/application.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,35 +99,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.SpringSecurityApplication.executor": "Debug",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "问题",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.33103448",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.SpringBootLabApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.SpringSecurityApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;问题&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.33103448&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;,
+    &quot;应用程序.SpringSecurityApplication.executor&quot;: &quot;Debug&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
   }
-}]]></component>
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
   <component name="RunManager" selected="Spring Boot.SpringSecurityApplication">
-    <configuration name="SpringBootLabApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="springBootLab" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.iocoder.boot.springbootlab.SpringBootLabApplication" />
+    <configuration name="SpringSecurityApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cn.iocoder.boot.springsecurity.SpringSecurityApplication" />
+      <module name="spring-security" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.iocoder.boot.springsecurity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -181,6 +185,7 @@
     <recent_temporary>
       <list>
         <item itemvalue="Spring Boot.SpringSecurityApplication" />
+        <item itemvalue="应用程序.SpringSecurityApplication" />
       </list>
     </recent_temporary>
   </component>
@@ -207,7 +212,8 @@
       <workItem from="1774873317624" duration="14061000" />
       <workItem from="1775097007971" duration="5912000" />
       <workItem from="1775113536683" duration="298000" />
-      <workItem from="1775113856858" duration="12139000" />
+      <workItem from="1775113856858" duration="18495000" />
+      <workItem from="1775281694968" duration="22666000" />
     </task>
     <servers />
   </component>
